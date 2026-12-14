@@ -21,3 +21,4 @@ data/*
 
 # Rapports
 metrics/drift_report.html
+.venv/
