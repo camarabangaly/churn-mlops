@@ -1,0 +1,23 @@
+# Environnement virtuel
+.venv/
+venv/
+
+# Python
+__pycache__/
+*.pyc
+
+# Tests
+.pytest_cache/
+
+# MLflow
+mlflow.db
+
+# Artefacts
+artifacts/
+
+# Données
+data/*
+!data/.gitkeep
+
+# Rapports
+metrics/drift_report.html
