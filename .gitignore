@@ -18,6 +18,7 @@ artifacts/
 # Données
 data/*
 !data/.gitkeep
+!data/*.dvc
 
 # Rapports
 metrics/drift_report.html
