@@ -28,6 +28,9 @@ def validate(path: str = "data/raw.csv") -> pd.DataFrame:
         f"Validation OK : {len(df)} lignes, "
         f"{len(df.columns)} colonnes"
     )
+    with open("data/validated.flag", "w") as f:
+        f.write("validated")
+
 
     return df
 
