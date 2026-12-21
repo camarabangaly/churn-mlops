@@ -6,3 +6,16 @@ stages:
       - src/validate_data.py
     outs:
       - data/validated.flag
+
+  train:
+    cmd: python -m src.train
+    deps:
+      - data/validated.flag
+      - data/raw.csv
+      - src/train.py
+      - src/preprocessing.py
+    params:
+      - train
+    metrics:
+      - metrics/metrics.json:
+          cache: false
