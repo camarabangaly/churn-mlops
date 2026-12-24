@@ -27,3 +27,4 @@ metrics/drift_report.html
 mlruns/
 mlartifacts/
 mlflow.db
+mlflow-ci-test.db*
